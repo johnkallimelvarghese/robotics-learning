@@ -42,7 +42,7 @@ details.
 Clone the repository:
 
 ``` bash
-git clone <repository-url>
+git clone https://github.com/johnkallimelvarghese/robotics-learning
 cd robotics
 ```
 
