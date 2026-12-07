@@ -1,3 +1,10 @@
+"""
+This script implements forward kinematics for a 2-link robotic arm.
+It defines functions to compute the positions of the base, joint 1, and the end effector based on the given joint angles and link lengths. 
+The script also provides a function to visualize the robotic arm in 2D space using Matplotlib. 
+Additionally, it calculates and visualizes the workspace of the robotic arm, both with and without joint limits.
+"""
+
 import numpy as np
 import matplotlib.pyplot as plt
 
